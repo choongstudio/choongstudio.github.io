@@ -34,6 +34,10 @@ h2{font-size:15px;letter-spacing:.2em;color:var(--muted);margin:56px 0 14px;font
 .pay{display:inline-block;font-weight:700;font-size:18px;text-decoration:none;color:var(--bg);background:var(--ink);border:3px solid var(--ink);padding:10px 22px}
 .pay:hover,.pay:focus{background:var(--bg);color:var(--ink)}
 .acct{margin-top:14px}
+.qr{display:none;margin:0}
+.qr img{display:block;width:160px;height:160px;background:#fff;padding:8px;border:3px solid var(--ink);image-rendering:pixelated}
+.qr figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+@media (hover:hover) and (pointer:fine){#kakao{display:none}.qr{display:block}}
 .help .fine{margin:12px 0 0;font-size:13px;color:var(--muted)}
 .contact{font-size:18px;font-weight:700;word-break:break-all}
 footer{margin-top:64px;padding-top:18px;border-top:2px solid var(--line);color:var(--muted);font-size:13px}
@@ -57,6 +61,16 @@ footer{margin-top:64px;padding-top:18px;border-top:2px solid var(--line);color:v
   </div>
 
   <div class="game">
+    <img src="https://toastrush.com/icon-192.png" alt="토스트 일잘러 아이콘" width="96" height="96">
+    <div>
+      <span class="tag">게임 · 출시 · 웹</span>
+      <h3>토스트 일잘러</h3>
+      <p>길거리 토스트 가게 직원이 되어<br>철판 세 개로 토스트를 굽고 손님과 배달 주문을 처리하는 요리 게임.</p>
+      <div class="links"><a href="https://toastrush.com/" target="_blank" rel="noopener">브라우저에서 바로 하기</a></div>
+    </div>
+  </div>
+
+  <div class="game">
     <img src="swingnote.svg" alt="스윙노트 아이콘" width="96" height="96">
     <div>
       <span class="tag">앱 · 개발 중 · Android · PC</span>
@@ -71,6 +85,10 @@ footer{margin-top:64px;padding-top:18px;border-top:2px solid var(--line);color:v
     <div class="help">
       <p>개발자가 고점에 물려 있습니다.<br>구조대를 보내 주시면 다음 작업의 밥값이 됩니다.</p>
       <a class="pay" id="kakao" href="https://qr.kakaopay.com/Ej8jwjVhq" target="_blank" rel="noopener">카카오페이로 보내기</a>
+      <figure class="qr">
+        <img src="kakaopay_qr.png" alt="카카오페이 송금 QR 코드" width="160" height="160">
+        <figcaption>휴대폰 카메라로 찍으면 카카오페이로 보낼 수 있어요.</figcaption>
+      </figure>
       <div class="acct" id="acctrow" hidden>
         <span id="bank">[은행 이름]</span>
         <span class="num" id="acct">[계좌번호]</span>
